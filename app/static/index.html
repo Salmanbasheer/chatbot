@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ChatBot — Personal AI Assistant</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="shell">
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-icon">✦</div><div><b>ChatBot</b><small>PERSONAL AI WORKSPACE</small></div></div>
+    <button class="new-chat" id="newChat">＋ New conversation</button>
+    <div class="nav-label">WORKSPACE</div>
+    <button class="nav active" data-view="chat">◈ &nbsp; AI Assistant</button>
+    <button class="nav" data-view="learn">▤ &nbsp; Learning Centre</button>
+    <button class="nav" data-view="coding">⌘ &nbsp; Coding Lab</button>
+    <button class="nav" data-view="database">▦ &nbsp; Database Lab</button>
+    <button class="nav" data-view="office">▣ &nbsp; Microsoft 365</button>
+    <button class="nav" data-view="website">◇ &nbsp; Website Studio</button>
+    <button class="nav" data-view="3d">⬡ &nbsp; 3D Studio</button>
+    <div class="nav-label">PERSONAL</div>
+    <button class="nav" data-view="projects">▧ &nbsp; My Projects</button>
+    <button class="nav" data-view="memory">◷ &nbsp; Memory</button>
+    <div class="sidebar-bottom"><span class="status-dot"></span> Local workspace <small>v0.1 foundation</small></div>
+  </aside>
+  <main class="main">
+    <header><div><span class="eyebrow">YOUR LEARNING & BUILDING PARTNER</span><h1 id="pageTitle">AI Assistant</h1></div><div class="header-right"><span class="pill"><i></i> Workspace ready</span></div></header>
+    <section id="chatView" class="view">
+      <div class="welcome" id="welcome">
+        <div class="orb">✦</div><p class="eyebrow">WELCOME TO YOUR WORKSPACE</p>
+        <h2>What would you like to<br><em>learn or create</em> today?</h2>
+        <p class="muted">Ask a question, work through an assignment, debug code, or plan your next project.</p>
+        <div class="suggestions">
+          <button class="suggestion" data-prompt="Teach me Python from zero with a beginner-friendly lesson.">⌘ <span><b>Learn programming</b><small>Start from the fundamentals</small></span></button>
+          <button class="suggestion" data-prompt="Teach me SQL and help me create my first database.">▦ <span><b>Learn databases</b><small>Practice SQL step by step</small></span></button>
+          <button class="suggestion" data-prompt="Help me plan a college assignment and explain each section.">▤ <span><b>College assignments</b><small>Plan, understand and improve</small></span></button>
+          <button class="suggestion" data-prompt="Help me plan and build a website from scratch.">◇ <span><b>Build a website</b><small>Plan and develop a project</small></span></button>
+        </div>
+      </div>
+      <div id="messages" class="messages"></div>
+      <form id="chatForm" class="composer">
+        <textarea id="messageInput" rows="1" placeholder="Message your AI assistant... (Enter to send, Shift+Enter for new line)"></textarea>
+        <div class="composer-foot"><span>AI can make mistakes. Verify important information.</span><button id="sendBtn" type="submit">Send ↑</button></div>
+      </form>
+    </section>
+    <section id="otherView" class="view hidden"></section>
+  </main>
+</div>
+<script src="/static/app.js"></script>
+</body></html>

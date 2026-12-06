@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: chatbot-personal-assistant
+    runtime: docker
+    plan: starter
+    healthCheckPath: /api/health
+    envVars:
+      - key: AI_PROVIDER
+        value: openai
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: OPENAI_MODEL
+        value: gpt-4o-mini
+      - key: DATABASE_PATH
+        value: /var/data/chatbot.db
+    disk:
+      name: chatbot-data
+      mountPath: /var/data
+      sizeGB: 1
